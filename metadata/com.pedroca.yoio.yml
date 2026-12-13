@@ -1,6 +1,6 @@
 AuthorName: Pedroca
 Categories:
-- Communication
+- Messaging
 CurrentVersionCode: 83
 Description: |-
   yoio é um chatbot brasileiro de regras, sem IA. Ele pesquisa, lembra das conversas, aprende com você e monta as próprias respostas com Markov. Grátis e open source (MIT).
