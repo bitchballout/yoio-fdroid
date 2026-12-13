@@ -1,9 +1,12 @@
-AuthorName: ''
+AuthorName: Pedroca
 Categories:
-- yoio-fdroid
-CurrentVersionCode: 2147483647
-IssueTracker: ''
+- Communication
+CurrentVersionCode: 83
+Description: |-
+  yoio é um chatbot brasileiro de regras, sem IA. Ele pesquisa, lembra das conversas, aprende com você e monta as próprias respostas com Markov. Grátis e open source (MIT).
+IssueTracker: https://github.com/bitchballout/yoio-bot/issues
+License: MIT
 Name: yoio
-SourceCode: ''
-Summary: ''
-WebSite: ''
+SourceCode: https://github.com/bitchballout/yoio-bot
+Summary: Chatbot brasileiro de regras, sem IA
+WebSite: https://yoio.is-a.software
