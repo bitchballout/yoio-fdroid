@@ -1,1 +1,53 @@
-{"/etc/issue.net":"Ubuntu 24.04.5 LTS","antiFeatures":{},"apksigner":"/home/hatch/workspace/android-build/sdk/build-tools/android-14/apksigner","archivePolicy0":[],"commandLine":["/tmp/fdroid-venv/bin/fdroid update"],"disabled":[],"endTimestamp":1797141876143,"failedBuilds":{},"fdroiddata":{"commitId":"ebcd088584dada7b2e1199a34aa09d03ca74105e","isDirty":false,"modifiedFiles":[],"untrackedFiles":["config.yml","keystore.p12"]},"jarsigner":"/home/hatch/workspace/android-build/jdk/bin/jarsigner","keytool":"/home/hatch/workspace/android-build/jdk/bin/keytool","needsUpdate":["7a3a980372f958b626a36aa7e5aa3f469b0e00a060cd99c2adeb8076d1d03cbd"],"noPackages":["7a3a980372f958b626a36aa7e5aa3f469b0e00a060cd99c2adeb8076d1d03cbd","com.pedroca.yoio"],"noUpdateCheck":["7a3a980372f958b626a36aa7e5aa3f469b0e00a060cd99c2adeb8076d1d03cbd","com.pedroca.yoio"],"stages":{"delete_disabled_builds":1797141870008,"index.make repo":1797141870654,"prepare_apps repo":1797141870647,"process_apks":1797141870008,"read_added_date_from_all_apks":1797141870647,"remove_apks":1797141870647,"scan_repo_files":1797141870645},"startTimestamp":1797152669000,"subcommand":"update"}
+{
+  "/etc/issue.net": "Ubuntu 24.04.5 LTS",
+  "commandLine": [
+    "/tmp/fdroid-venv/bin/fdroid update"
+  ],
+  "fdroiddata": {
+    "commitId": "770595d0ffd76ebb5c6f95389b9b60673e540288",
+    "isDirty": false,
+    "modifiedFiles": [],
+    "untrackedFiles": [
+      "config.yml",
+      "repo/yoio-7.0.apk",
+      "repo/yoio-7.1.apk",
+      "repo/yoio-7.2.apk",
+      "repo/yoio-7.3.apk",
+      "repo/yoio-7.4.apk",
+      "repo/yoio-7.5.apk",
+      "repo/yoio-7.6.apk",
+      "repo/yoio-7.7.apk",
+      "repo/yoio-7.8.apk",
+      "repo/yoio-7.9.apk",
+      "repo/yoio-8.0.apk",
+      "repo/yoio-8.1.apk",
+      "repo/yoio-8.2.apk",
+      "repo/yoio-8.3.apk",
+      "repo/yoio-8.4.apk",
+      "repo/yoio-8.5.apk",
+      "repo/yoio-8.6.apk",
+      "repo/yoio-8.7.apk",
+      "repo/yoio-8.8.apk",
+      "repo/yoio-8.9.apk",
+      "repo/yoio-9.0.apk",
+      "repo/yoio-9.1.apk",
+      "repo/yoio-9.2.apk",
+      "repo/yoio-9.3.apk",
+      "repo/yoio-9.4.apk",
+      "repo/yoio-9.5.apk",
+      "repo/yoio-9.6.apk",
+      "repo/yoio-9.7.apk"
+    ]
+  },
+  "stages": {
+    "delete_disabled_builds": 1797142009185,
+    "index.make repo": 1797142020589,
+    "prepare_apps repo": 1797142020582,
+    "process_apks": 1797142009185,
+    "read_added_date_from_all_apks": 1797142020582,
+    "remove_apks": 1797142020580,
+    "scan_repo_files": 1797142020578
+  },
+  "startTimestamp": 1797152809000,
+  "subcommand": "update"
+}
