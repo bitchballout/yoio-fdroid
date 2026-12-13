@@ -1,1 +1,25 @@
-{"/etc/issue.net":"Ubuntu 24.04.5 LTS","antiFeatures":{},"apksigner":"/home/hatch/workspace/android-build/sdk/build-tools/android-14/apksigner","archivePolicy0":[],"commandLine":["/tmp/fdroid-venv/bin/fdroid update"],"disabled":[],"endTimestamp":1797142057573,"failedBuilds":{},"fdroiddata":{"commitId":"cd7621c8c6de32a2954afb08671afa8d421857a5","isDirty":false,"modifiedFiles":[],"untrackedFiles":["config.yml"]},"jarsigner":"/home/hatch/workspace/android-build/jdk/bin/jarsigner","keytool":"/home/hatch/workspace/android-build/jdk/bin/keytool","needsUpdate":["7a3a980372f958b626a36aa7e5aa3f469b0e00a060cd99c2adeb8076d1d03cbd"],"noPackages":["7a3a980372f958b626a36aa7e5aa3f469b0e00a060cd99c2adeb8076d1d03cbd","com.pedroca.yoio"],"noUpdateCheck":["7a3a980372f958b626a36aa7e5aa3f469b0e00a060cd99c2adeb8076d1d03cbd","com.pedroca.yoio"],"stages":{"delete_disabled_builds":1797142042220,"index.make repo":1797142052862,"prepare_apps repo":1797142052855,"process_apks":1797142042220,"read_added_date_from_all_apks":1797142052855,"remove_apks":1797142052853,"scan_repo_files":1797142052852},"startTimestamp":1797152842000,"subcommand":"update"}
+{
+  "/etc/issue.net": "Ubuntu 24.04.5 LTS",
+  "commandLine": [
+    "/tmp/fdroid-venv/bin/fdroid update"
+  ],
+  "fdroiddata": {
+    "commitId": "78117777db5547d4973939705f33d5f6341f0105",
+    "isDirty": false,
+    "modifiedFiles": [],
+    "untrackedFiles": [
+      "config.yml"
+    ]
+  },
+  "stages": {
+    "delete_disabled_builds": 1797142265478,
+    "index.make repo": 1797142276687,
+    "prepare_apps repo": 1797142276681,
+    "process_apks": 1797142265478,
+    "read_added_date_from_all_apks": 1797142276680,
+    "remove_apks": 1797142276678,
+    "scan_repo_files": 1797142276677
+  },
+  "startTimestamp": 1797153065000,
+  "subcommand": "update"
+}
