@@ -1,0 +1,1 @@
+yoio 10.0 com YIO-2, Markov montando respostas, memória e pesquisa.
