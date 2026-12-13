@@ -10,3 +10,8 @@ Name: yoio
 SourceCode: https://github.com/bitchballout/yoio-bot
 Summary: Chatbot brasileiro de regras, sem IA
 WebSite: https://yoio.is-a.software
+AuthorWebSite: https://yoio.is-a.software
+Changelog: https://github.com/bitchballout/yoio-bot/releases
+AntiFeatures:
+  NonFreeNet:
+    en-US: Usa APIs públicas e login opcional
