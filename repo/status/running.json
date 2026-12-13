@@ -1,0 +1,46 @@
+{
+  "/etc/issue.net": "Ubuntu 24.04.5 LTS",
+  "commandLine": [
+    "/tmp/fdroid-venv/bin/fdroid update"
+  ],
+  "fdroiddata": {
+    "commitId": "2d4136ffeba1849e97fac963cad21810ff32077e",
+    "isDirty": false,
+    "modifiedFiles": [],
+    "untrackedFiles": [
+      "config.yml",
+      "keystore.p12",
+      "metadata/7a3a980372f958b626a36aa7e5aa3f469b0e00a060cd99c2adeb8076d1d03cbd.yml",
+      "metadata/com.pedroca.yoio.yml",
+      "repo/entry.jar",
+      "repo/entry.json",
+      "repo/icons-120/com.pedroca.yoio.83.png",
+      "repo/icons-160/com.pedroca.yoio.83.png",
+      "repo/icons-240/com.pedroca.yoio.83.png",
+      "repo/icons-320/com.pedroca.yoio.83.png",
+      "repo/icons-480/com.pedroca.yoio.83.png",
+      "repo/icons-640/com.pedroca.yoio.83.png",
+      "repo/icons/com.pedroca.yoio.83.png",
+      "repo/icons/icon.png",
+      "repo/index-v1.jar",
+      "repo/index-v1.json",
+      "repo/index-v2.json",
+      "repo/index.jar",
+      "repo/index.xml",
+      "repo/status/running.json",
+      "tmp/apkcache.json",
+      "tmp/repo_1797140582000.json"
+    ]
+  },
+  "stages": {
+    "delete_disabled_builds": 1797140586640,
+    "index.make repo": 1797140586643,
+    "prepare_apps repo": 1797140586642,
+    "process_apks": 1797140586640,
+    "read_added_date_from_all_apks": 1797140586642,
+    "remove_apks": 1797140586641,
+    "scan_repo_files": 1797140586641
+  },
+  "startTimestamp": 1797151386000,
+  "subcommand": "update"
+}

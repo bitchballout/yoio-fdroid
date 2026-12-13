@@ -1,0 +1,57 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "yoio.apk": {
+    "hash": "c6771809a19117bf30882a9f8985adf93b87e39a2ca48638863644d4d9e27847",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {
+      "160": "res/mipmap-mdpi-v4/ic_launcher.png",
+      "240": "res/mipmap-hdpi-v4/ic_launcher.png",
+      "320": "res/mipmap-xhdpi-v4/ic_launcher.png",
+      "480": "res/mipmap-xxhdpi-v4/ic_launcher.png",
+      "640": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+      "-1": "res/mipmap-mdpi-v4/ic_launcher.png"
+    },
+    "icons": {
+      "640": "com.pedroca.yoio.83.png",
+      "480": "com.pedroca.yoio.83.png",
+      "320": "com.pedroca.yoio.83.png",
+      "240": "com.pedroca.yoio.83.png",
+      "160": "com.pedroca.yoio.83.png",
+      "0": "com.pedroca.yoio.83.png"
+    },
+    "antiFeatures": {},
+    "packageName": "com.pedroca.yoio",
+    "versionCode": 83,
+    "name": "yoio",
+    "versionName": "10.0",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 34,
+    "sig": "098185c85be83c735c6c755c0c4eb1c1",
+    "signer": "fb3fdaf4bcd79f19f5844ca7e681d035263a775311fb49159e73ea69226143b0",
+    "size": 1049751,
+    "apkName": "yoio.apk",
+    "icon": "com.pedroca.yoio.83.png",
+    "added": 1797140582.446354
+  },
+  "icon.png": {
+    "name": "icon",
+    "apkName": "icon.png",
+    "hash": "7a3a980372f958b626a36aa7e5aa3f469b0e00a060cd99c2adeb8076d1d03cbd",
+    "hashType": "sha256",
+    "ipfsCIDv1": null,
+    "versionCode": 0,
+    "versionName": "7a3a980",
+    "packageName": "7a3a980372f958b626a36aa7e5aa3f469b0e00a060cd99c2adeb8076d1d03cbd",
+    "size": 19969,
+    "added": 1797140582.446864
+  }
+}
